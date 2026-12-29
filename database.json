@@ -1,3 +1,71 @@
 {
-    "license": "CC BY-SA 4.0"
+    "license": "CC BY-SA 4.0",
+    "id": "relay_ip_v1",
+    "name": "Relay IP",
+    "updated": "2026-12-29",
+    "entries": 185225,
+    "lists": {
+        "relay-ipv4.txt": 130268,
+        "relay-ipv6.txt": 43618
+    },
+    "files": {
+        "relay-ipv4.txt": {
+            "bytes": 2266567,
+            "sha256": "8132d854f0c0da9a1ba96fb05a8acbeb9e2059041f90bf3f4ba17264a6aee45b"
+        },
+        "relay-ipv6.txt": {
+            "bytes": 1049847,
+            "sha256": "3c9450f5018d2ef86e38e16d9f7c01e66ed2b8a3ab3491a0f70bf6ba828d2f65"
+        },
+        "relay_ip_v1.csv.gz": {
+            "bytes": 1249572,
+            "sha256": "729c0c546c0d47176a071a971d78eb152ec18e8505f65af4d20ce53e527c68cc"
+        },
+        "relay_ip_v1.mmdb": {
+            "bytes": 1196889,
+            "sha256": "48c112c13306fd77aaddfbe45a83d9c68d3a7f69a6d0122b88af98d89a177de3"
+        },
+        "relay_provider_v1.csv.gz": {
+            "bytes": 1580,
+            "sha256": "80c8e6208ed548710d13c92cac5a062d20071d1efe1b0e83dd5caa1c0dfc0924"
+        }
+    },
+    "columns": {
+        "csvgz": [
+            {
+                "name": "start_ip",
+                "type": "ipaddress"
+            },
+            {
+                "name": "end_ip",
+                "type": "ipaddress"
+            },
+            {
+                "name": "provider",
+                "type": "string"
+            },
+            {
+                "name": "confidence",
+                "type": "string"
+            },
+            {
+                "name": "last_seen",
+                "type": "date"
+            }
+        ],
+        "mmdb": [
+            {
+                "name": "provider",
+                "type": "string"
+            },
+            {
+                "name": "confidence",
+                "type": "string"
+            },
+            {
+                "name": "last_seen",
+                "type": "date"
+            }
+        ]
+    }
 }
