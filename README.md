@@ -61,7 +61,7 @@ The [docs](https://docs.internetdata.io/database/relay-ip/relay-ip?utm_source=gi
 
 ## More IP data
 
-- [Tor IP](https://github.com/internetdata/tor-ip-database): every Tor exit node and relay, free here too
+- [Tor IP](https://github.com/internetdata/tor-ip-database): Tor exit nodes and relays, free here too
 - [InternetData's API](https://docs.internetdata.io/?utm_source=github&utm_medium=referral&utm_campaign=relay-ip-database): look up any IP address without downloading a file
 - [All our databases](https://internetdata.io/databases?utm_source=github&utm_medium=referral&utm_campaign=relay-ip-database): geolocation, ASNs, VPNs, companies and more
 
