@@ -2,28 +2,28 @@
     "license": "CC BY-SA 4.0",
     "id": "relay_ip_v1",
     "name": "Relay IP",
-    "updated": "2026-12-30",
-    "entries": 186629,
+    "updated": "2026-12-31",
+    "entries": 187501,
     "lists": {
-        "relay-ipv4.txt": 130669,
-        "relay-ipv6.txt": 43619
+        "relay-ipv4.txt": 132201,
+        "relay-ipv6.txt": 43620
     },
     "files": {
         "relay-ipv4.txt": {
-            "bytes": 2273431,
-            "sha256": "c0fe1a5c7a7ec7e1710ebad22d2ea49ae5d5df194494f3905c2979eb7962c322"
+            "bytes": 2299576,
+            "sha256": "e33518c5dbb736788f4d0f96ee39b747baf4ad184fecf646a77c4f9c64126843"
         },
         "relay-ipv6.txt": {
-            "bytes": 1049872,
-            "sha256": "1a5f12da3901dbcdd5529e867519e42e1fe2048a5b3011ebcde06227576faa98"
+            "bytes": 1049897,
+            "sha256": "b4af265aedcce446cdca5fd992e1837609ef831a24b3481f98d7124b38437fcb"
         },
         "relay_ip_v1.csv.gz": {
-            "bytes": 1268329,
-            "sha256": "469a22e92efd0743cf894c88f5dca48aa7a4a022ec6d34dd4fd9096c5f192768"
+            "bytes": 1287081,
+            "sha256": "e91941473dbd5448126581180602feaf8435936d227899fd5f30363d2081b91d"
         },
         "relay_ip_v1.mmdb": {
-            "bytes": 1227240,
-            "sha256": "5402dc4420ffd9efb9332cb24ddafeef06454eaad0350cfb2a1a0b07e5b39069"
+            "bytes": 1262194,
+            "sha256": "1735f55edbdd74b043c91b573ec0d3fcdce2fba455765f70d331020058a44592"
         },
         "relay_provider_v1.csv.gz": {
             "bytes": 1580,
