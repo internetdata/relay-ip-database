@@ -4,14 +4,14 @@ The IP ranges of iCloud Private Relay, Cloudflare WARP, Zscaler and other privac
 
 ## Download
 
-**Updated December 31, 2026**
+**Updated January 1, 2027**
 
 | File | What's in it | Size |
 | --- | --- | --- |
-| [`relay-ipv4.txt`](https://github.com/internetdata/relay-ip-database/releases/latest/download/relay-ipv4.txt) | 132,201 IPv4 ranges, one CIDR per line | 2.19 MB |
-| [`relay-ipv6.txt`](https://github.com/internetdata/relay-ip-database/releases/latest/download/relay-ipv6.txt) | 43,620 IPv6 ranges, one CIDR per line | 1.00 MB |
-| [`relay_ip_v1.csv.gz`](https://github.com/internetdata/relay-ip-database/releases/latest/download/relay_ip_v1.csv.gz) | The full database as a gzipped CSV, 187,501 rows | 1.23 MB |
-| [`relay_ip_v1.mmdb`](https://github.com/internetdata/relay-ip-database/releases/latest/download/relay_ip_v1.mmdb) | The same rows as an MMDB, to look up an IP address | 1.20 MB |
+| [`relay-ipv4.txt`](https://github.com/internetdata/relay-ip-database/releases/latest/download/relay-ipv4.txt) | 133,364 IPv4 ranges, one CIDR per line | 2.21 MB |
+| [`relay-ipv6.txt`](https://github.com/internetdata/relay-ip-database/releases/latest/download/relay-ipv6.txt) | 43,619 IPv6 ranges, one CIDR per line | 1.00 MB |
+| [`relay_ip_v1.csv.gz`](https://github.com/internetdata/relay-ip-database/releases/latest/download/relay_ip_v1.csv.gz) | The full database as a gzipped CSV, 188,937 rows | 1.24 MB |
+| [`relay_ip_v1.mmdb`](https://github.com/internetdata/relay-ip-database/releases/latest/download/relay_ip_v1.mmdb) | The same rows as an MMDB, to look up an IP address | 1.22 MB |
 | [`relay_provider_v1.csv.gz`](https://github.com/internetdata/relay-ip-database/releases/latest/download/relay_provider_v1.csv.gz) | The name and website behind each provider ID | 1.54 KB |
 
 These links always give you the latest files. The [releases page](https://github.com/internetdata/relay-ip-database/releases) keeps each day's, with their checksums.
@@ -41,7 +41,7 @@ with maxminddb.open_database("relay_ip_v1.mmdb") as db:
     print(db.get("104.28.28.0"))
 ```
 
-This prints `{'confidence': 'high', 'last_seen': '2026-12-30', 'provider': 'apple_private_relay'}`. An IP address that isn't in the database gives `None`.
+This prints `{'confidence': 'high', 'last_seen': '2026-12-31', 'provider': 'apple_private_relay'}`. An IP address that isn't in the database gives `None`.
 
 Any MaxMind DB reader can open the file through its generic lookup, and so can our free [`mmdb`](https://github.com/internetdata/mmdb) command line tool: `mmdb read 104.28.28.0 relay_ip_v1.mmdb`.
 
